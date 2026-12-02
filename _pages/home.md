@@ -97,6 +97,7 @@ That can (and has been) done in different languages:
 | Language | Sources |
 | -------- | ------- |
 | Java     | <https://github.com/leasingninja/leasingninja-java-boundedcontexts-domainmodel> |
+| Java (before 14) | <https://github.com/leasingninja/leasingninja-javabefore14-boundedcontexts-domainmodel> |
 | PHP      | <https://github.com/leasingninja/leasingninja-php-boundedcontexts-domainmodel> |
 | Python   | <https://github.com/leasingninja/leasingninja-python-boundedcontexts-domainmodel> |
 | Swift    | <https://github.com/leasingninja/leasingninja-swift-boundedcontexts-domainmodel> |
@@ -104,6 +105,10 @@ That can (and has been) done in different languages:
 | Ruby     | <https://github.com/leasingninja/leasingninja-ruby-boundedcontexts-domainmodel> |
 | Kotlin   | <https://github.com/leasingninja/leasingninja-kotlin-boundedcontexts-domainmodel> |
 | TypeScript | <https://github.com/leasingninja/leasingninja-typescript-boundedcontexts-domainmodel> |
+| JavaScript | <https://github.com/leasingninja/leasingninja-javascript-boundedcontexts-domainmodel> |
+| Object Pascal | <https://github.com/leasingninja/leasingninja-objectpascal-boundedcontexts-domainmodel> |
+
+The JavaScript incarnation is still at an early stage.
 
 ## Functional Variant
 
@@ -135,6 +140,7 @@ Currently there are the following incarnations:
 | Language | Architecture                                        | Technology | Sources |
 | -------- | --------------------------------------------------- | ---------- | ------- |
 | Java     | Strategic: Bounded Contexts, Tactical: Domain Model | UI: Spring WebMVC, Persistence: Hibernate | <https://github.com/leasingninja/leasingninja-java-boundedcontexts-domainmodel> |
+| Java     | Strategic: Bounded Contexts, Tactical: Domain Model | Java 11 (without records) | <https://github.com/leasingninja/leasingninja-javabefore14-boundedcontexts-domainmodel> |
 | Java     | Strategic: Big Ball of Mud, Tactical: Anemic Domain Model | | <https://github.com/leasingninja/leasingninja-java-bigballofmud-anemicdomainmodel> |
 | PHP      | Strategic: Bounded Contexts, Tactical: Domain Model | | <https://github.com/leasingninja/leasingninja-php-boundedcontexts-domainmodel> |
 | Python   | Strategic: Bounded Contexts, Tactical: Domain Model | | <https://github.com/leasingninja/leasingninja-python-boundedcontexts-domainmodel> |
@@ -143,4 +149,6 @@ Currently there are the following incarnations:
 | Kotlin   | Strategic: Bounded Contexts, Tactical: Domain Model | | <https://github.com/leasingninja/leasingninja-kotlin-boundedcontexts-domainmodel> |
 | Ruby     | Strategic: Bounded Contexts, Tactical: Domain Model | | <https://github.com/leasingninja/leasingninja-ruby-boundedcontexts-domainmodel> |
 | TypeScript | Strategic: Bounded Contexts, Tactical: Domain Model | | <https://github.com/leasingninja/leasingninja-typescript-boundedcontexts-domainmodel> |
+| JavaScript | Strategic: Bounded Contexts, Tactical: Domain Model | | <https://github.com/leasingninja/leasingninja-javascript-boundedcontexts-domainmodel> |
+| Object Pascal | Strategic: Bounded Contexts, Tactical: Domain Model | Free Pascal and Delphi | <https://github.com/leasingninja/leasingninja-objectpascal-boundedcontexts-domainmodel> |
 | F#       | Strategic: Bounded Contexts, Tactical: Functional Domain Model | | <https://github.com/leasingninja/leasingninja-fsharp-boundedcontexts-domainmodel> |
