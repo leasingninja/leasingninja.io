@@ -6,28 +6,21 @@ header:
   overlay_image: /assets/images/autumn-leaves.jpeg
 ---
 
-<!-- 
-The LeasingNinja shows what I think is a good architecture — but it also compares that architecture to other possible styles, so you can make an educated choice for your own system.
--->
-
-You want to know how to apply and implement Domain-Driven Design? You’re looking for a real world example? Great, you’ve found it! The idea of the LeasingNinja is to have one domain that is small enough to be grasped easily and big enough to show the different DDD[^ddd-jargon] concepts in a real world end-to-end example.
+You want to know how to apply and implement Domain-Driven Design (and good software architecture in general)? You’re looking for a real world example? Great, you’ve found it! The idea of the LeasingNinja is to have one domain that is small enough to be grasped easily and big enough to show the different DDD[^ddd-jargon] concepts in a real world end-to-end example.
 
 [^ddd-jargon]: I assume some familiarity with the DDD jargon. To get that or for a refresh have a look at Eric Evans’s [*DDD Reference*](https://www.domainlanguage.com/ddd/reference/).
 
-**WARNING:** The LeasingNinja is currently in a beta state.
-I still hope it can already be of some help.
-{: .notice--warning}
+The LeasingNinja shows what I ([Henning Schwentner](https://hschwentner.io)) think is a good architecture — but it also compares that architecture to other styles, so you can make an educated choice for your own system.
 
-There are different *incarnations* (i.e. implementations) of the LeasingNinja, to show the pros and cons of different styles and solutions. The domain always stays the same, so the incarnations can be compared easily — but each one is idiomatic, following the conventions and standard tooling of its particular programming language and tech stack. Each incarnation is a combination of styles.
+There are different *incarnations* (or rather *in-code-ations* ;-) of the LeasingNinja. The domain always stays the same, so the incarnations can be compared easily. They differ in two ways:
 
-We use different styles in: strategic design, implementation of the domain “layer,” programming language, and other properties of programming.
-Strategic stuff contains big ball of mud versus bounded contexts vs CQRS.
-Domain layer: domain model vs anemic domain model vs polluted domain model vs event sourced domain model.
-For programming languages the Java version is developed the farthest.
-<!-- There are also beginning implementations in PHP, Swift, Python.
-Other languages will follow eventually. -->
+- **Architecture.** Bounded contexts with a rich domain model, a functional domain model, and — as a counterexample — a big ball of mud with an anemic domain model. More styles, like CQRS and event sourcing, are planned.
+- **Language and technology.** The same domain model in many programming languages, each one idiomatic for its language and tech stack. So you can see what DDD looks like in *your* language.
 
-All incarnations are accessible for everyone under MIT license on GitHub. Some of the better incarnations are meant to serve as blueprint for new projects. The worse incarnations are examples of “how to *not* do it.” Be warned to use those as blueprints...
+The good incarnations are meant to serve as blueprints — for humans and AI agents alike. A developer can study them and use them as a starting point for a new project. An agent can use them as a reference for how DDD is done in a particular language. The counterexamples show “how *not* to do it,” so be careful not to use those as blueprints… All incarnations are freely available on GitHub under the MIT license.
+
+**Note:** The LeasingNinja is a work in progress. The incarnations differ in how complete they are: the Java incarnation is the most complete, others are still at an early stage.
+{: .notice--info}
 
 ## Ok, Show Me the Code!
 
@@ -109,6 +102,13 @@ That can (and has been) done in different languages:
 | Object Pascal | <https://github.com/leasingninja/leasingninja-objectpascal-boundedcontexts-domainmodel> |
 
 The JavaScript incarnation is still at an early stage.
+
+All incarnations follow the same principles:
+
+- **Java is the reference.** It is the most complete incarnation. New incarnations are ported from it, including its tests.
+- **Idiomatic, not translated.** An incarnation is not “Java written in another language.” It uses the idioms of its language, even where that means differences in naming or structure. The same holds for everything around the code: build tools, frameworks, test frameworks, and dependency management are the ones native to the particular tech stack.
+- **Each repository stands on its own.** It needs nothing from the other repositories.
+- **Current technology.** Language versions, frameworks, and tools are kept up to date, unless an incarnation is about an older version on purpose (like Java before 14).
 
 ## Functional Variant
 
