@@ -103,7 +103,7 @@ That can be (and has been) done in different languages:
 
 All incarnations follow the same principles:
 
-- **Java is the reference.** It is the most complete incarnation. New incarnations are ported from it, including its tests.
+- **Same domain, same behavior.** All incarnations implement the same domain model and are verified by equivalent tests, so you can compare them directly.
 - **Idiomatic, not translated.** An incarnation is not “Java written in another language.” It uses the idioms of its language, even where that means differences in naming or structure. The same holds for everything around the code: build tools, frameworks, test frameworks, and dependency management are the ones native to the particular tech stack.
 - **Each repository stands on its own.** It needs nothing from the other repositories.
 - **Current technology.** Language versions, frameworks, and tools are kept up to date, unless an incarnation is about an older version on purpose (like Java before 14).
