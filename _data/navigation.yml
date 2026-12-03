@@ -1,8 +1,8 @@
 # main links
 main:
-  - title: "Domain"
+  - title: '<i class="fa-solid fa-car"></i> Domain'
     url: /#so-what-is-the-domain-in-our-example
-  - title: "Incarnations"
+  - title: '<i class="fa-solid fa-code"></i> Incarnations'
     url: /#overview
-  - title: "GitHub"
+  - title: '<i class="fa-brands fa-github"></i> Source Code'
     url: https://github.com/leasingninja
