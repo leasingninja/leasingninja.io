@@ -24,7 +24,7 @@ The good incarnations are meant to serve as blueprints — for humans and AI age
 
 ## Ok, Show Me the Code!
 
-Not so fast young padawan! The first D in DDD stands for Domain and one important rule is that we have to at least some understanding of the domain before we start coding. (If you want to ignore this warning you can easily jump forward to the incarnations [here](https://www.github.com/leasingninja)).
+Not so fast young padawan! The first D in DDD stands for Domain and one important rule is that we have to have at least some understanding of the domain before we start coding. (If you want to ignore this warning you can easily jump forward to the incarnations [here](https://www.github.com/leasingninja)).
 
 ## So, What Is the Domain in our Example?
 
