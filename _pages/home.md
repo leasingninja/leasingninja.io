@@ -10,14 +10,14 @@ You want to know how to apply and implement Domain-Driven Design (and good softw
 
 [^ddd-jargon]: I assume some familiarity with the DDD jargon. To get it, or for a refresher, have a look at Eric Evans’s [*DDD Reference*](https://www.domainlanguage.com/ddd/reference/).
 
-The LeasingNinja shows what I ([Henning Schwentner](https://hschwentner.io)) think is a good architecture — but it also compares that architecture to other styles, so you can make an educated choice for your own system.
+The LeasingNinja shows what I ([Henning Schwentner](https://hschwentner.io)) think is a good architecture—but it also compares that architecture to other styles, so you can make an educated choice for your own system.
 
 There are different *incarnations* (or rather *in-code-ations* ;-) of the LeasingNinja. The domain always stays the same, so the incarnations can be compared easily. They differ in two ways:
 
-- **Architecture.** Bounded contexts with a rich domain model, a functional domain model, and — as a counterexample — a big ball of mud with an anemic domain model. More styles, like CQRS and event sourcing, are planned.
+- **Architecture.** Bounded contexts with a rich domain model, a functional domain model, and—as a counterexample—a big ball of mud with an anemic domain model. More styles, like CQRS and event sourcing, are planned.
 - **Language and technology.** The same domain model in many programming languages, each one idiomatic for its language and tech stack. So you can see what DDD looks like in *your* language.
 
-The good incarnations are meant to serve as blueprints — for humans and AI agents alike. A developer can study them and use them as a starting point for a new project. An agent can use them as a reference for how DDD is done in a particular language. The counterexamples show “how *not* to do it,” so be careful not to use those as blueprints… All incarnations are freely available on GitHub under the MIT license.
+The good incarnations are meant to serve as blueprints—for humans and AI agents alike. A developer can study them and use them as a starting point for a new project. An agent can use them as a reference for how DDD is done in a particular language. The counterexamples show “how *not* to do it,” so be careful not to use those as blueprints… All incarnations are freely available on GitHub under the MIT license.
 
 **Note:** The LeasingNinja is a work in progress. The incarnations differ in how complete they are: the Java incarnation is the most complete, others are still at an early stage.
 {: .notice--info}
@@ -37,7 +37,7 @@ Imagine Bob wants to reduce his carbon footprint. He would like to swap his dirt
 The salesperson calculates the monthly rate. Bob signs the contract and the salesperson passes the contract on to the risk department. Then a risk manager looks at Bob’s credit rating, decides that it is good enough, and votes “yes” on the contract. Only now does the contract become legally valid. The risk manager informs the salesperson, who hands the keys to Bob.
 
 Phew, that’s a lot of text!
-Let’s model it in a more graphical way — a [domain story](https://domainstorytelling.org).
+Let’s model it in a more graphical way—a [domain story](https://domainstorytelling.org).
 
 <video width="640" height="480" preload autoplay loop>
   <source src="/assets/images/domainstory-leasingninja.mp4" type="video/mp4"/>
@@ -64,7 +64,7 @@ We extract them from the domain story to draw the context map:
 
 ![Context map](/assets/images/contextmap-leasingninja.drawio.svg)
 
-## Going Deeper Into the Details
+## Going Deeper into the Details
 
 The next step is to drill deeper into the individual bounded contexts.
 Let’s start with “Sales”:
@@ -128,7 +128,7 @@ To compare, let’s look at simpler (not to say uglier) styles:
 | -------- | --------------------------------------------------- | ------- |
 | <i class="devicon-java-plain colored"></i> Java     | Strategic: Big Ball of Mud, Tactical: Anemic Domain Model | <https://github.com/leasingninja/leasingninja-java-bigballofmud-anemicdomainmodel> |
 
-## What About Different Technologies?
+## What about Different Technologies?
 
 ## All Incarnations
 
