@@ -101,8 +101,6 @@ That can (and has been) done in different languages:
 | JavaScript | <https://github.com/leasingninja/leasingninja-javascript-boundedcontexts-domainmodel> |
 | Object Pascal | <https://github.com/leasingninja/leasingninja-objectpascal-boundedcontexts-domainmodel> |
 
-The JavaScript incarnation is still at an early stage.
-
 All incarnations follow the same principles:
 
 - **Java is the reference.** It is the most complete incarnation. New incarnations are ported from it, including its tests.
@@ -137,18 +135,18 @@ To compare, let’s look at simpler (not to say uglier) styles:
 To see an overview of all the different ways we can implement this same domain, take a look at the following table.
 Currently there are the following incarnations:
 
-| Language | Architecture                                        | Technology | Sources |
-| -------- | --------------------------------------------------- | ---------- | ------- |
-| Java     | Strategic: Bounded Contexts, Tactical: Domain Model | UI: Spring WebMVC, Persistence: Hibernate | <https://github.com/leasingninja/leasingninja-java-boundedcontexts-domainmodel> |
-| Java     | Strategic: Bounded Contexts, Tactical: Domain Model | Java 11 (without records) | <https://github.com/leasingninja/leasingninja-javabefore14-boundedcontexts-domainmodel> |
-| Java     | Strategic: Big Ball of Mud, Tactical: Anemic Domain Model | | <https://github.com/leasingninja/leasingninja-java-bigballofmud-anemicdomainmodel> |
-| PHP      | Strategic: Bounded Contexts, Tactical: Domain Model | | <https://github.com/leasingninja/leasingninja-php-boundedcontexts-domainmodel> |
-| Python   | Strategic: Bounded Contexts, Tactical: Domain Model | | <https://github.com/leasingninja/leasingninja-python-boundedcontexts-domainmodel> |
-| Swift    | Strategic: Bounded Contexts, Tactical: Domain Model | | <https://github.com/leasingninja/leasingninja-swift-boundedcontexts-domainmodel> |
-| C#       | Strategic: Bounded Contexts, Tactical: Domain Model | | <https://github.com/leasingninja/leasingninja-csharp-boundedcontexts-domainmodel> |
-| Kotlin   | Strategic: Bounded Contexts, Tactical: Domain Model | | <https://github.com/leasingninja/leasingninja-kotlin-boundedcontexts-domainmodel> |
-| Ruby     | Strategic: Bounded Contexts, Tactical: Domain Model | | <https://github.com/leasingninja/leasingninja-ruby-boundedcontexts-domainmodel> |
-| TypeScript | Strategic: Bounded Contexts, Tactical: Domain Model | | <https://github.com/leasingninja/leasingninja-typescript-boundedcontexts-domainmodel> |
-| JavaScript | Strategic: Bounded Contexts, Tactical: Domain Model | | <https://github.com/leasingninja/leasingninja-javascript-boundedcontexts-domainmodel> |
-| Object Pascal | Strategic: Bounded Contexts, Tactical: Domain Model | Free Pascal and Delphi | <https://github.com/leasingninja/leasingninja-objectpascal-boundedcontexts-domainmodel> |
-| F#       | Strategic: Bounded Contexts, Tactical: Functional Domain Model | | <https://github.com/leasingninja/leasingninja-fsharp-boundedcontexts-domainmodel> |
+| Language | Architecture                                        | Technology | Status | Sources |
+| -------- | --------------------------------------------------- | ---------- | ------ | ------- |
+| Java     | Strategic: Bounded Contexts, Tactical: Domain Model | UI: Spring WebMVC, Persistence: Hibernate | largely fleshed out | <https://github.com/leasingninja/leasingninja-java-boundedcontexts-domainmodel> |
+| Java     | Strategic: Bounded Contexts, Tactical: Domain Model | Java 11 (without records) | largely fleshed out | <https://github.com/leasingninja/leasingninja-javabefore14-boundedcontexts-domainmodel> |
+| Java     | Strategic: Big Ball of Mud, Tactical: Anemic Domain Model | | early stage | <https://github.com/leasingninja/leasingninja-java-bigballofmud-anemicdomainmodel> |
+| PHP      | Strategic: Bounded Contexts, Tactical: Domain Model | | in progress | <https://github.com/leasingninja/leasingninja-php-boundedcontexts-domainmodel> |
+| Python   | Strategic: Bounded Contexts, Tactical: Domain Model | | in progress | <https://github.com/leasingninja/leasingninja-python-boundedcontexts-domainmodel> |
+| Swift    | Strategic: Bounded Contexts, Tactical: Domain Model | | early stage | <https://github.com/leasingninja/leasingninja-swift-boundedcontexts-domainmodel> |
+| C#       | Strategic: Bounded Contexts, Tactical: Domain Model | | in progress | <https://github.com/leasingninja/leasingninja-csharp-boundedcontexts-domainmodel> |
+| Kotlin   | Strategic: Bounded Contexts, Tactical: Domain Model | | in progress | <https://github.com/leasingninja/leasingninja-kotlin-boundedcontexts-domainmodel> |
+| Ruby     | Strategic: Bounded Contexts, Tactical: Domain Model | | in progress | <https://github.com/leasingninja/leasingninja-ruby-boundedcontexts-domainmodel> |
+| TypeScript | Strategic: Bounded Contexts, Tactical: Domain Model | | in progress | <https://github.com/leasingninja/leasingninja-typescript-boundedcontexts-domainmodel> |
+| JavaScript | Strategic: Bounded Contexts, Tactical: Domain Model | | early stage | <https://github.com/leasingninja/leasingninja-javascript-boundedcontexts-domainmodel> |
+| Object Pascal | Strategic: Bounded Contexts, Tactical: Domain Model | Free Pascal and Delphi | in progress | <https://github.com/leasingninja/leasingninja-objectpascal-boundedcontexts-domainmodel> |
+| F#       | Strategic: Bounded Contexts, Tactical: Functional Domain Model | | early stage | <https://github.com/leasingninja/leasingninja-fsharp-boundedcontexts-domainmodel> |
