@@ -130,7 +130,7 @@ To compare, let’s look at simpler (not to say uglier) styles:
 
 ## What About Different Technologies?
 
-## Overview
+## All Incarnations
 
 To see an overview of all the different ways we can implement this same domain, take a look at the following table.
 Currently there are the following incarnations:

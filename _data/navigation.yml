@@ -2,7 +2,5 @@
 main:
   - title: '<i class="fa-solid fa-car"></i> Domain'
     url: /#so-what-is-the-domain-in-our-example
-  - title: '<i class="fa-solid fa-code"></i> Incarnations'
-    url: /#overview
-  - title: '<i class="fa-brands fa-github"></i> Source Code'
-    url: https://github.com/leasingninja
+  - title: '<i class="fa-solid fa-code"></i> Code'
+    url: /#ok-show-me-the-code
