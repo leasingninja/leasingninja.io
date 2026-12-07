@@ -39,10 +39,7 @@ The salesperson calculates the monthly rate. Bob signs the contract and the sale
 Phew, that’s a lot of text!
 Let’s model it in a more graphical way—a [domain story](https://domainstorytelling.org).
 
-<video width="640" height="480" preload autoplay loop>
-  <source src="/assets/images/domainstory-leasingninja.mp4" type="video/mp4"/>
-  <p>Your browser does not support the video tag and cannot show the domain story.</p>
-</video>
+![Leasing domain story](/assets/images/domainstory-leasingninja.egn.svg)
 
 In this coarse-grained domain story, we get an overview of what is happening in our domain.
 We can also see many words of the domain language:
@@ -57,7 +54,7 @@ Looking at our domain story, we can see interaction between the customer and the
 And there is work that the risk manager does alone.
 Considering this, we find two bounded contexts:
 
-![The leasing domain with contexts](/assets/images/domainstory-leasingninja-with-contexts.png)
+![The leasing domain with contexts](/assets/images/domainstory-leasingninja-with-contexts.egn.svg)
 
 There is the “Sales” context and the “Risk Management” context.
 We extract them from the domain story to draw the context map:
@@ -69,7 +66,7 @@ We extract them from the domain story to draw the context map:
 The next step is to drill deeper into the individual bounded contexts.
 Let’s start with “Sales”:
 
-![Sales story](/assets/images/domainstory-leasingninja-2-sales-fine-grained.dst.svg)
+![Sales story](/assets/images/domainstory-leasingninja-2-sales-fine-grained.egn.svg)
 
 In this finer-grained domain story, we can find elements for our domain model.
 As a rule of thumb, we take:
