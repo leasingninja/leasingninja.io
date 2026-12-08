@@ -56,7 +56,7 @@ Considering this, we find two bounded contexts:
 
 ![The leasing domain with contexts](/assets/images/domainstory-leasingninja-with-contexts.egn.svg)
 
-There is the “Sales” context and the “Risk Management” context.
+There is the “Sales” context and the “Risk Assessment” context.
 We extract them from the domain story to draw the context map:
 
 ![Context map](/assets/images/contextmap-leasingninja.drawio.svg)
