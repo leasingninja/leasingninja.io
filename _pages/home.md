@@ -125,7 +125,7 @@ To compare, let’s look at simpler (not to say uglier) styles:
 | -------- | --------------------------------------------------- | ------- |
 | <i class="devicon-java-plain colored"></i> Java     | Strategic: Big Ball of Mud, Tactical: Anemic Domain Model | <https://github.com/leasingninja/leasingninja-java-bigballofmud-anemicdomainmodel> |
 
-## What about Different Technologies?
+<!-- ## What about Different Technologies? -->
 
 ## All Incarnations
 
