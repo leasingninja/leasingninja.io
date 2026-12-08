@@ -103,7 +103,7 @@ All incarnations follow the same principles:
 - **Same domain, same behavior.** All incarnations implement the same domain model and are verified by equivalent tests, so you can compare them directly.
 - **Idiomatic, not translated.** An incarnation is not “Java written in another language.” It uses the idioms of its language, even where that means differences in naming or structure. The same holds for everything around the code: build tools, frameworks, test frameworks, and dependency management are the ones native to the particular tech stack.
 - **Each repository stands on its own.** It needs nothing from the other repositories.
-- **Current technology.** Language versions, frameworks, and tools are kept up to date, unless an incarnation is about an older version on purpose (like Java before 14).
+- **Current technology.** Language versions, frameworks, and tools are kept up to date, unless an incarnation is about an older version on purpose (like Java before 14 or the big ball of mud).
 
 ## Functional Variant
 
@@ -135,7 +135,7 @@ The following table shows all the ways in which the same domain is currently imp
 | -------- | --------------------------------------------------- | ---------- | ------ | ------- |
 | <i class="devicon-java-plain colored"></i> Java     | Strategic: Bounded Contexts, Tactical: Domain Model | UI: Spring Web MVC, Persistence: Hibernate | largely fleshed out | <https://github.com/leasingninja/leasingninja-java-boundedcontexts-domainmodel> |
 | <i class="devicon-java-plain colored"></i> Java     | Strategic: Bounded Contexts, Tactical: Domain Model | Java 11 (without records) | largely fleshed out | <https://github.com/leasingninja/leasingninja-javabefore14-boundedcontexts-domainmodel> |
-| <i class="devicon-java-plain colored"></i> Java     | Strategic: Big Ball of Mud, Tactical: Anemic Domain Model | | early stage | <https://github.com/leasingninja/leasingninja-java-bigballofmud-anemicdomainmodel> |
+| <i class="devicon-java-plain colored"></i> Java     | Strategic: Big Ball of Mud, Tactical: Anemic Domain Model | Java 8, Spring Boot 2, javax.persistence (legacy on purpose) | early stage | <https://github.com/leasingninja/leasingninja-java-bigballofmud-anemicdomainmodel> |
 | <i class="devicon-php-plain colored"></i> PHP      | Strategic: Bounded Contexts, Tactical: Domain Model | | in progress | <https://github.com/leasingninja/leasingninja-php-boundedcontexts-domainmodel> |
 | <i class="devicon-python-plain colored"></i> Python   | Strategic: Bounded Contexts, Tactical: Domain Model | | in progress | <https://github.com/leasingninja/leasingninja-python-boundedcontexts-domainmodel> |
 | <i class="devicon-swift-plain colored"></i> Swift    | Strategic: Bounded Contexts, Tactical: Domain Model | | early stage | <https://github.com/leasingninja/leasingninja-swift-boundedcontexts-domainmodel> |
